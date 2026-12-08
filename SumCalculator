@@ -16,3 +16,5 @@ public class SumCalculator {
         scanner.close();
     }
 }
+
+Output is Sum of numbers.
